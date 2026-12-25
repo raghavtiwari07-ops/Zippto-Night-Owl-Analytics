@@ -1,0 +1,207 @@
+{
+  "night_n": {
+    "free": 0.74670584889563,
+    "control": 0.6501291742416994,
+    "difference": 0.0965766746539306,
+    "ci95": [
+      0.06696001601422705,
+      0.12619333329363416
+    ],
+    "p": 1.6609750493178342e-10,
+    "lift_pct": 14.854997818945158
+  },
+  "day_n": {
+    "free": 3.4539292823964356,
+    "control": 3.421299397186872,
+    "difference": 0.03262988520956345,
+    "ci95": [
+      -0.02597754694935544,
+      0.09123731736848234
+    ],
+    "p": 0.2751700305902763,
+    "lift_pct": 0.9537278507807013
+  },
+  "night_margin": {
+    "free": -26.68982212445195,
+    "control": -7.262041145264219,
+    "difference": -19.42778097918773,
+    "ci95": [
+      -20.807283754708337,
+      -18.048278203667124
+    ],
+    "p": 5.101522842041892e-166,
+    "lift_pct": 267.52507443251176
+  },
+  "day_margin": {
+    "free": 328.65720891079724,
+    "control": 323.67580904219693,
+    "difference": 4.981399868600306,
+    "ci95": [
+      -0.9872791222169193,
+      10.95007885941753
+    ],
+    "p": 0.10188611626487297,
+    "lift_pct": 1.539009011313197
+  },
+  "night_conversion": {
+    "free": 0.21528106929566784,
+    "control": 0.2117500717634676,
+    "difference": 0.0035309975322002363,
+    "ci95": [
+      -0.004307462219870004,
+      0.011369457284270476
+    ],
+    "p": 0.37727803183045366,
+    "lift_pct": 1.667530736964513
+  },
+  "day_conversion": {
+    "free": 0.8657218693715044,
+    "control": 0.8653238924504832,
+    "difference": 0.0003979769210211703,
+    "ci95": [
+      -0.006128002455517596,
+      0.006923956297559937
+    ],
+    "p": 0.9048569439276642,
+    "lift_pct": 0.04599167138378118
+  },
+  "night_aov": {
+    "free": 475.53594071346964,
+    "control": 474.54272205460296,
+    "difference": 0.9932186588666809,
+    "ci95": [
+      -4.206556439971014,
+      6.192993757704376
+    ],
+    "p": 0.7081192214413168
+  },
+  "day_aov": {
+    "free": 576.5432745536633,
+    "control": 574.0346546034232,
+    "difference": 2.5086199502401314,
+    "ci95": [
+      -0.2998681288399925,
+      5.317108029320256
+    ],
+    "p": 0.07999299578759264
+  },
+  "assignment_counts": {
+    "free_delivery": 21098,
+    "control": 20902
+  },
+  "srm_p": 0.33887923920748797,
+  "weekly_night_orders_per_assigned": [
+    {
+      "week": 0,
+      "experiment_group": "control",
+      "orders": 1659,
+      "assigned": 20902,
+      "rate": 0.07937039517749497
+    },
+    {
+      "week": 0,
+      "experiment_group": "free_delivery",
+      "orders": 2287,
+      "assigned": 21098,
+      "rate": 0.10839890036970329
+    },
+    {
+      "week": 1,
+      "experiment_group": "control",
+      "orders": 1649,
+      "assigned": 20902,
+      "rate": 0.07889197206008994
+    },
+    {
+      "week": 1,
+      "experiment_group": "free_delivery",
+      "orders": 2117,
+      "assigned": 21098,
+      "rate": 0.10034126457484122
+    },
+    {
+      "week": 2,
+      "experiment_group": "control",
+      "orders": 1779,
+      "assigned": 20902,
+      "rate": 0.08511147258635537
+    },
+    {
+      "week": 2,
+      "experiment_group": "free_delivery",
+      "orders": 2012,
+      "assigned": 21098,
+      "rate": 0.09536448952507347
+    },
+    {
+      "week": 3,
+      "experiment_group": "control",
+      "orders": 1652,
+      "assigned": 20902,
+      "rate": 0.07903549899531145
+    },
+    {
+      "week": 3,
+      "experiment_group": "free_delivery",
+      "orders": 1908,
+      "assigned": 21098,
+      "rate": 0.09043511233292255
+    },
+    {
+      "week": 4,
+      "experiment_group": "control",
+      "orders": 1675,
+      "assigned": 20902,
+      "rate": 0.08013587216534303
+    },
+    {
+      "week": 4,
+      "experiment_group": "free_delivery",
+      "orders": 1863,
+      "assigned": 21098,
+      "rate": 0.08830220874016495
+    },
+    {
+      "week": 5,
+      "experiment_group": "control",
+      "orders": 1703,
+      "assigned": 20902,
+      "rate": 0.08147545689407712
+    },
+    {
+      "week": 5,
+      "experiment_group": "free_delivery",
+      "orders": 1934,
+      "assigned": 21098,
+      "rate": 0.09166745663096028
+    },
+    {
+      "week": 6,
+      "experiment_group": "control",
+      "orders": 1711,
+      "assigned": 20902,
+      "rate": 0.08185819538800115
+    },
+    {
+      "week": 6,
+      "experiment_group": "free_delivery",
+      "orders": 1856,
+      "assigned": 21098,
+      "rate": 0.08797042373684709
+    },
+    {
+      "week": 7,
+      "experiment_group": "control",
+      "orders": 1761,
+      "assigned": 20902,
+      "rate": 0.08425031097502632
+    },
+    {
+      "week": 7,
+      "experiment_group": "free_delivery",
+      "orders": 1777,
+      "assigned": 21098,
+      "rate": 0.08422599298511707
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "raw":340249,
+    "duplicate_rows_removed":3702,
+    "utc_raw":102224,
+    "unique":336547,
+    "test_unique":900,
+    "status_after_dedup":{
+      "DELIVERED":317851,
+      "REFUNDED":10005,
+      "CANCELLED":8691
+    },
+    "delivered":316981,
+    "refund_rows_unique":10005,
+    "zero_store_nights":0,
+    "store_nights":896,
+    "unmatched_night_orders":0
+  }
+]
